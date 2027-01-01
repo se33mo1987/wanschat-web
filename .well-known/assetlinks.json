@@ -1,0 +1,14 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "app.wans.wans",
+   "sha256_cert_fingerprints": [
+    "AF:26:4D:7D:E3:36:EF:2F:E6:88:54:BE:1C:09:C1:00:5D:44:05:32:BA:2A:0F:A5:BA:EE:A0:74:90:D6:1A:BF"
+   ]
+  }
+ }
+]
